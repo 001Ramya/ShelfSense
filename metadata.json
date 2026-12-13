@@ -1,0 +1,6 @@
+{
+  "name": "ShelfSense",
+  "description": "Smart Food Inventory & Freshness Management System for restaurants, hotels, supermarkets, bakeries, and food businesses in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
